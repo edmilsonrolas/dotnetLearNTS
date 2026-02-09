@@ -1,0 +1,33 @@
+http://localhost:5262/api/stock/
+
+
+###
+POST  http://localhost:5262/api/stock
+Content-Type: application/json
+
+{
+  "symbol": "AAPL",
+  "companyName": "Apple Inc.",
+  "purchase": 180,
+  "lastDiv": 0.88,
+  "industry": "Technology",
+  "marketCap": 2800000000000
+}
+
+
+
+###
+PUT  http://localhost:5262/api/stock/4
+Content-Type: application/json
+
+{
+  "symbol": "PLTR",
+  "companyName": "Palantir",
+  "purchase": 23.00,
+  "lastDiv": 0,
+  "industry": "Technology",
+  "marketCap": 3286282
+}
+
+###
+DELETE http://localhost:5262/api/stock/16
